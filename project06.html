@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forms</title>
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+  <form action=""></form>
+    <fieldset >
+      <legend>Personal Information</legend>
+        <table>
+          <tr>
+            <td>
+              <label for="fname">First Name:</label>
+            </td>
+            <td>
+              <input
+                type="text"
+                name="fname"
+                id="fname"
+                placeholder="ex:Shubham"
+                required
+              />
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="sname">Surname:</label>
+            </td>
+            <td>
+              <input
+                type="text"
+                name="sname"
+                id="sname"
+                placeholder="ex:Yadav"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="mobnum">Mobile no.:</label></td>
+            <td>
+              <input
+                type="tel"
+                name="mobnum"
+                id="mobnum"
+                placeholder="ex:8114566147"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="email">email:</label></td>
+            <td>
+              <input
+                type="email"
+                name="email"
+                id="email"
+                placeholder="ex:shubh97095@gmail.com"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="password">Password:</label>
+            </td>
+            <td>
+              <input
+                type="password"
+                name="password"
+                id="password"
+                maxlength="8"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="conform pass"></label>Confirm Password:</td>
+            <td>
+              <input
+                type="text"
+                name="conform pass"
+                id="conform pass"
+                maxlength="8"
+                required
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="DOB">DOB:</label></td>
+            <td><input type="date" name="DOB" id="DOB" /></td>
+          </tr>
+          <tr>
+            <td><label for="AGE">AGE:</label></td>
+            <td><input type="number" name="AGE" id="AGE" /></td>
+          </tr>
+          <tr>
+            <td>
+              <label for="Gender">Gender:</label>
+            </td>
+            <td>
+              <input type="radio" />Male <input type="radio" />Female
+              <input type="radio" />Others
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="select country">Select Country</label>
+            </td>
+            <td>
+              <select name="select country" id="select Country">
+                <option value="INDIA">INDIA</option>
+                <option value="CHINA">CHINA</option>
+                <option value="USA">USA</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="Upload">Upload Picture</label>
+            </td>
+            <td><input type="file" /></td>
+          </tr>
+          <tr>
+            <td><input type="reset" /></td>
+          </tr>
+        </table>
+      </fieldset>
+      <fieldset>
+        <legend>Course Details</legend>
+        <table>
+          <tr>
+            <td><label for="select course">Select Course:</label></td>
+            <td>
+              <select name="select course" id="select course">
+                <option value="Python Full Stack">Python Full Stack</option>
+                <option value="Java Full Stack">Java Full Stack</option>
+                <option value="Mern">Mern</option>
+                <option value="React">React</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Delivery Mode">Delivery Mode:</label></td>
+            <td><input type="radio">ONLINE</td>
+            <td><input type="radio">OFFLINE</td>
+          </tr>
+          <tr>
+            <td><label for="Institute">INSTITUTE NAME:</label></td>
+            <td><input type="text"></td>
+          </tr>
+          <tr>
+            <td>
+              <label for="Coding Knowledge">Choose your present Coding Knowledge Level</label><br>
+              <input type="range" id="Coding Knowledge" name="Coding Knowledge" min="0" max="100" value="50">
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="Comment">Comment</label>
+              <br>
+              <textarea name="Comment" id="Comment" rows="5" cols="30"></textarea>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <button type="submit">Submit</button>
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+    </form>
+  </body>
+</html>
